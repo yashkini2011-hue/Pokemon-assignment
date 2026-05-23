@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.box {
+  height: 85%;
+  width: 60vw;
+  background: linear-gradient(to right, #f9d423 60%, #fffaeb 60%);
+  border: 2px solid black;
+  border-radius: 20px;
+
+  position: relative;
+  overflow: hidden;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 6px 0px 8px rgba(0, 0, 0, 0.2);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.logo img {
+  height: 50px;
+  padding-left: 20px;
+}
+
+.icon img {
+  height: 30px;
+  padding-right: 20px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  margin-top: 70px;
+  position: relative;
+  left: 50px;
+}
+.content h3 {
+  font-size: 12px;
+  letter-spacing: 10px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif, Times, serif;
+}
+
+.content h1 {
+  font-size: 80px;
+  /* position: absolute;
+    left: 180px;
+    top: 20%; */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content p {
+  position: relative;
+  top: 10px;
+}
+
+.content h2 {
+  position: relative;
+  top: 30px;
+}
+
+.content img {
+  position: absolute;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+}
+
+.dots {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  gap: 18px;
+  right: 20px;
+  top: 40%;
+  transform: translateY(-50%);
+}
+.dot1 {
+  height: 10px;
+  width: 10px;
+  background-color: black;
+  border-radius: 50%;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  background-color: #fcc60c;
+  border-radius: 50%;
+}
+
+.card-container svg {
+  position: absolute;
+  top: 80%;
+  overflow: hidden;
+}
